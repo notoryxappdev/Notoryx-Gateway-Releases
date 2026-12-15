@@ -15,10 +15,10 @@ Downloads for **NOTORYX Gateway**, a policy-controlled bridge foundation for mes
 ## Install
 
 ```bash
-python3 -m pip install notoryx_gateway-0.1.0a2-py3-none-any.whl
+python3 -m pip install notoryx_gateway-0.1.0a3-py3-none-any.whl
 ```
 
-Optional radio support: `pip install "notoryx_gateway-0.1.0a2-py3-none-any.whl[meshcore]"` or `[meshtastic]`.
+Optional radio support: `pip install "notoryx_gateway-0.1.0a3-py3-none-any.whl[meshcore]"` or `[meshtastic]`.
 
 ## Run it
 
@@ -28,6 +28,7 @@ Since 0.1.0a2 the package includes the `notoryx-gateway` command:
 notoryx-gateway check-config gateway.toml      # validate, opens no devices
 notoryx-gateway run gateway.toml --health-file health.json
 notoryx-gateway simulate gateway.toml --input capture.jsonl
+notoryx-gateway health health.json             # since 0.1.0a3
 ```
 
 An example settings file and the full guide are in the source repository (`examples/gateway.toml`, `docs/service.md`). All radio adapters are receive-only.
@@ -48,4 +49,9 @@ shasum -a 256 -c SHA256SUMS
 | Reticulum adapter | Receive only prototype, not tested on a live stack |
 | Concurrent forwarding safety | Implemented, covered by tests |
 | Gateway service and CLI (reconnect, health file, clean shutdown) | Implemented, not hardware tested |
+| Translator contracts and checks | Implemented, covered by tests |
 | Cross protocol translation | Not done |
+
+## Licence
+
+Apache License 2.0 since 0.1.0a3. The licence file is inside the wheel and source package.
