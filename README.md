@@ -15,10 +15,10 @@ Downloads for **NOTORYX Gateway**, a policy-controlled bridge foundation for mes
 ## Install
 
 ```bash
-python3 -m pip install notoryx_gateway-0.1.0a3-py3-none-any.whl
+python3 -m pip install notoryx_gateway-0.1.0a4-py3-none-any.whl
 ```
 
-Optional radio support: `pip install "notoryx_gateway-0.1.0a3-py3-none-any.whl[meshcore]"` or `[meshtastic]`.
+Optional radio support: `pip install "notoryx_gateway-0.1.0a4-py3-none-any.whl[meshcore]"` or `[meshtastic]`.
 
 ## Run it
 
@@ -32,6 +32,8 @@ notoryx-gateway health health.json             # since 0.1.0a3
 ```
 
 An example settings file and the full guide are in the source repository (`examples/gateway.toml`, `docs/service.md`). All radio adapters are receive-only.
+
+**MeshCore:** a MeshCore radio hands each stored message to one app and then drops it. Since 0.1.0a4 the gateway fetches them all while it is connected, so other apps on the same radio will not see those messages. Use a radio dedicated to the gateway.
 
 ## Verify a download
 
