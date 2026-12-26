@@ -1,6 +1,6 @@
 # NOTORYX Gateway: Releases
 
-Downloads for **NOTORYX Gateway**, a policy-controlled bridge foundation for mesh networks (MeshCore, Meshtastic, Reticulum). Source: [notoryxappdev/Notoryx-Gateway](https://github.com/notoryxappdev/Notoryx-Gateway).
+Downloads for **NOTORYX Gateway**, a policy-controlled bridge foundation for mesh networks (MeshCore, Meshtastic, Reticulum).
 
 > **Experimental.** Every release here is a pre-release. Nothing has been tested on radio hardware yet. Do not rely on it for real traffic.
 
