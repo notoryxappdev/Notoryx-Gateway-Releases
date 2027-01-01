@@ -54,6 +54,27 @@ shasum -a 256 -c SHA256SUMS
 | Translator contracts and checks | Implemented, covered by tests |
 | Cross protocol translation | Not done |
 
+<!-- disclaimer:start -->
+## Disclaimer
+
+### Radio use and FCC rules
+
+NOTORYX GATEWAY is software that controls a radio. It doesn't certify a transmitter, grant a license or decide whether a setting is legal. You are responsible for what your radio transmits. Before you transmit, check your exact radio, antenna, firmware, settings and region against the manufacturer's instructions and the rules that apply to you. A region, a preset or a channel name in the app, or a frequency such as 915 MHz, is not proof of compliance.
+
+- **United States, license-free use (FCC Part 15):** check the equipment authorization for your device and follow its conditions on antenna, power, installation and RF exposure. Being inside 902–928 MHz doesn't make every radio, antenna, power level, bandwidth or operating mode legal. Part 15 devices must not cause harmful interference and must accept any they receive. If the FCC tells you to stop because of harmful interference, stop until it is fixed.
+- **Amateur radio (FCC Part 97):** if you operate under amateur rules instead, you need the right license and must follow the rules on bands, station identification and permitted traffic. Messages encoded to obscure their meaning are restricted, so don't assume that mesh encryption is allowed on amateur bands.
+- **Outside the United States:** follow your own regulator. Frequencies, power, antenna limits, permitted modes and duty-cycle limits differ, so don't copy settings from another country without checking.
+- **Bridging:** a bridge makes your radios repeat other people's messages on another network, by themselves. Only bridge channels you have permission to bridge, and watch your airtime.
+
+Official references: [FCC equipment authorization search](https://apps.fcc.gov/oetcf/eas/reports/GenericSearch.cfm), [47 CFR § 15.5 (Part 15 conditions)](https://www.ecfr.gov/current/title-47/section-15.5), [§ 15.203 (antennas)](https://www.ecfr.gov/current/title-47/section-15.203), [§ 15.247 (spread-spectrum and digitally modulated devices)](https://www.ecfr.gov/current/title-47/section-15.247) and [§ 97.113 (prohibited amateur transmissions)](https://www.ecfr.gov/current/title-47/section-97.113). This is general information, not legal advice or a ruling on your equipment.
+
+### Privacy and limits
+
+- **Bridged messages lose their protection.** A message that crosses over is readable by whoever can read the channel on the other side. Tell people on both networks.
+- **Experimental.** Nothing has been tested on radio hardware yet. Don't rely on it for real traffic.
+- **Not for emergencies or life safety.** Delivery and range are never guaranteed. Carry another way to call for help, such as a phone, a satellite messenger or a locator beacon.
+<!-- disclaimer:end -->
+
 ## Licence
 
 Apache License 2.0 since 0.1.0a3. The licence file is inside the wheel and source package.
